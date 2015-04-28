@@ -17,10 +17,10 @@
 *  onMessages(Message paramMessage)
 
 ### 3. AccessToken
-       implements Permission 
-1.     enum UserPermission
-1.     enum FriendsPermission
-1.     enum ExtendedPermission
+      ` implements Permission `
+    `enum UserPermission`
+    `enum FriendsPermission`   
+    `enum ExtendedPermission`
 
 
 web.xml
@@ -39,6 +39,6 @@ web.xml
 	    <servlet-name>GetAccessToken</servlet-name>
 	    <url-pattern>/get.accesstoken/*</url-pattern>
         </servlet-mapping> 
-***
+
 
 [http://ip/protjectname/access_token.html](http://ip/protjectname/access_token.html)
