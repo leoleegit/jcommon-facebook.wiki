@@ -21,9 +21,11 @@
 1.     enum UserPermission
 1.     enum FriendsPermission
 1.     enum ExtendedPermission
-web.xml
+
+
 ***
 
+web.xml
         <servlet>
 	    <description>GetAccessToken</description>
 	    <display-name>GetAccessToken</display-name>
