@@ -17,6 +17,10 @@
 *  onMessages(Message paramMessage)
 
 ### 3. AccessToken
+       implements Permission 
+1.     enum UserPermission
+1.     enum FriendsPermission
+1.     enum ExtendedPermission
 web.xml
 ***
 
