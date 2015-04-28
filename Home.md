@@ -23,8 +23,6 @@
 1.     enum ExtendedPermission
 
 
-***
-
 web.xml
         <servlet>
 	    <description>GetAccessToken</description>
@@ -41,4 +39,6 @@ web.xml
 	    <servlet-name>GetAccessToken</servlet-name>
 	    <url-pattern>/get.accesstoken/*</url-pattern>
         </servlet-mapping> 
+***
+
 [http://ip/protjectname/access_token.html](http://ip/protjectname/access_token.html)
