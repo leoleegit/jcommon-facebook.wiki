@@ -12,9 +12,25 @@
 *  replayMessage(RequestCallback callback, String message_id, String message) ;
 
 ### 2. interface PageListener
-`*  onPosts(Feed paramFeed)`
-`*  onComments(Feed paramFeed, Comment paramComment)`
-`*  onMessages(Message paramMessage)`
+*  onPosts(Feed paramFeed)
+*  onComments(Feed paramFeed, Comment paramComment)
+*  onMessages(Message paramMessage)
 
 ### 3. AccessToken
+web.xml
+      `  <servlet>`
+	    `<description>GetAccessToken</description>`
+	    `<display-name>GetAccessToken</display-name>`
+	    `<servlet-name>GetAccessToken</servlet-name>`
+	    `<servlet-class>org.jcommon.com.facebook.servlet.GetAccessToken</servlet-class>`
+	    `<load-on-startup>0</load-on-startup>`
+	    `<init-param>`
+           `<param-name>facebook_app</param-name>`
+           `<param-value>spotlight_facebook_app</param-value>`
+        `</init-param>`
+	`</servlet>`
+	`<servlet-mapping>`
+	    `<servlet-name>GetAccessToken</servlet-name>`
+	    `<url-pattern>/get.accesstoken/*</url-pattern>`
+	`</servlet-mapping> `
 http://ip/protjectname/access_token.html
