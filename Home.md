@@ -18,11 +18,11 @@
 
 ### 3. AccessToken
 web.xml
+***
+
         <servlet>
 	    <description>GetAccessToken</description>
 	    <display-name>GetAccessToken</display-name>
-***
-
 	    <servlet-name>GetAccessToken</servlet-name>
 	    <servlet-class>org.jcommon.com.facebook.servlet.GetAccessToken</servlet-class>
 	   <load-on-startup>0</load-on-startup>
