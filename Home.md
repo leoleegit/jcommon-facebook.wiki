@@ -16,7 +16,9 @@
 *  onComments(Feed paramFeed, Comment paramComment)
 *  onMessages(Message paramMessage)
 
-### 3. AccessToken
+### 3. FacebookManager 
+
+### 4. AccessToken
       ` implements Permission `
     `enum UserPermission`
     `enum FriendsPermission`   
